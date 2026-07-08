@@ -238,7 +238,7 @@ export default function Quiz() {
 
           <div className="card" style={{ marginTop: 8 }}>
             <span className="eyebrow">Espaço Akairos</span>
-            <h2>Eu sou Gisele Campos, psicóloga cristã.</h2>
+            <h2>Eu sou Gisele Campos, cristã, formada em psicologia e trabalho nessa área.</h2>
             <p style={{ marginTop: 12 }}>
               Ajudo {result.bridge}, através de terapia online que não separa
               sua fé de quem você é — e não julga o que você sente.
