@@ -1,0 +1,212 @@
+:root {
+  --cream: #faf6ef;
+  --cream-2: #f3ead9;
+  --terracotta: #b16955;
+  --terracotta-dark: #8f5442;
+  --gold: #c9a961;
+  --ink: #3a2e27;
+  --ink-soft: #6b5c52;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.serif {
+  font-family: "Cinzel", serif;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 560px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  color: var(--terracotta);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.btn {
+  appearance: none;
+  border: none;
+  cursor: pointer;
+  background: var(--terracotta);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 16px 28px;
+  border-radius: 999px;
+  width: 100%;
+  max-width: 360px;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--terracotta-dark);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--terracotta);
+  color: var(--terracotta);
+}
+
+.btn-whatsapp {
+  background: #2fae60;
+}
+
+.btn-whatsapp:hover {
+  background: #268f4f;
+}
+
+.option {
+  width: 100%;
+  text-align: left;
+  background: var(--white);
+  border: 1.5px solid var(--cream-2);
+  border-radius: 16px;
+  padding: 16px 18px;
+  font-size: 16px;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.option:hover {
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.progress-track {
+  width: 100%;
+  max-width: 360px;
+  height: 6px;
+  background: var(--cream-2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--gold);
+  transition: width 0.3s ease;
+}
+
+input[type="text"],
+input[type="tel"] {
+  width: 100%;
+  max-width: 360px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--cream-2);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  background: var(--white);
+  color: var(--ink);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.error-text {
+  color: var(--terracotta-dark);
+  font-size: 13px;
+  margin-top: -8px;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 24px;
+  padding: 32px 24px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(58, 46, 39, 0.08);
+}
+
+.divider {
+  width: 48px;
+  height: 2px;
+  background: var(--gold);
+  margin: 4px 0;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid var(--cream-2);
+  border-top-color: var(--terracotta);
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.footer-note {
+  font-size: 12px;
+  color: var(--ink-soft);
+  opacity: 0.7;
+  margin-top: 8px;
+}
